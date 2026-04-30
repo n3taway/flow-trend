@@ -1,0 +1,98 @@
+{
+  "user": {
+    "id": "44196397",
+    "username": "elonmusk",
+    "displayName": "Elon Musk",
+    "avatar": "https://pbs.twimg.com/profile_images/1845482317344886785/JMxBh1I1_normal.jpg",
+    "bio": "Read @WallStreetSilv",
+    "followersCount": 213000000,
+    "followingCount": 1024,
+    "tweetCount": 52000
+  },
+  "tweets": [
+    {
+      "id": "1896987654321098765",
+      "text": "The future of AI is incredibly exciting. We're seeing breakthroughs that will fundamentally change how we interact with technology.",
+      "createdAt": "2026-03-04T18:30:00.000Z",
+      "likes": 125000,
+      "retweets": 15600,
+      "replies": 8900,
+      "quotes": 2300,
+      "impressions": 45000000,
+      "media": [],
+      "urls": [],
+      "isRetweet": false,
+      "quotedTweetId": "1896555544433221100",
+      "quotedTweet": {
+        "id": "1896555544433221100",
+        "text": "Introducing GPT-5: our most capable model yet. Available today for ChatGPT Plus, Team, and Enterprise users.",
+        "createdAt": "2026-03-04T17:00:00.000Z",
+        "authorUsername": "OpenAI",
+        "authorDisplayName": "OpenAI",
+        "authorAvatar": "https://pbs.twimg.com/profile_images/1634058036934500352/b4F1eVpJ_normal.jpg"
+      }
+    },
+    {
+      "id": "1896987654321098764",
+      "text": "Starship Flight 10 is looking good. Full stack integration complete. Launch window opens next week.",
+      "createdAt": "2026-03-04T14:15:00.000Z",
+      "likes": 280000,
+      "retweets": 32000,
+      "replies": 12000,
+      "quotes": 5600,
+      "impressions": 89000000,
+      "media": [],
+      "urls": [],
+      "isRetweet": false,
+      "quotedTweetId": null,
+      "quotedTweet": null
+    },
+    {
+      "id": "1896987654321098763",
+      "text": "Tesla Optimus is now capable of performing complex household tasks autonomously. The pace of improvement is exponential.",
+      "createdAt": "2026-03-03T22:00:00.000Z",
+      "likes": 195000,
+      "retweets": 24000,
+      "replies": 9500,
+      "quotes": 3200,
+      "impressions": 67000000,
+      "media": [],
+      "urls": ["https://tesla.com/optimus"],
+      "isRetweet": false,
+      "quotedTweetId": null,
+      "quotedTweet": null
+    },
+    {
+      "id": "1896987654321098762",
+      "text": "Working on making X the everything app. Payments launching in more countries soon.",
+      "createdAt": "2026-03-03T16:45:00.000Z",
+      "likes": 89000,
+      "retweets": 8900,
+      "replies": 5600,
+      "quotes": 1200,
+      "impressions": 34000000,
+      "media": [],
+      "urls": [],
+      "isRetweet": false,
+      "quotedTweetId": null,
+      "quotedTweet": null
+    },
+    {
+      "id": "1896987654321098761",
+      "text": "The Boring Company has completed the Vegas Loop expansion. 68 stations now operational.",
+      "createdAt": "2026-03-02T20:30:00.000Z",
+      "likes": 145000,
+      "retweets": 18000,
+      "replies": 7800,
+      "quotes": 2100,
+      "impressions": 52000000,
+      "media": [],
+      "urls": [],
+      "isRetweet": false,
+      "quotedTweetId": null,
+      "quotedTweet": null
+    }
+  ],
+  "lastTweetId": "1896987654321098765",
+  "lastFetchedAt": "2026-03-05T00:00:00.000Z"
+}

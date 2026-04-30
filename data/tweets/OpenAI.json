@@ -1,0 +1,61 @@
+{
+  "user": {
+    "id": "1013005286617149440",
+    "username": "OpenAI",
+    "displayName": "OpenAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1634058036934500352/b4F1eVpJ_normal.jpg",
+    "bio": "Creating safe AGI that benefits all of humanity.",
+    "followersCount": 8500000,
+    "followingCount": 150,
+    "tweetCount": 4200
+  },
+  "tweets": [
+    {
+      "id": "1896555544433221100",
+      "text": "Introducing GPT-5: our most capable model yet. Available today for ChatGPT Plus, Team, and Enterprise users.\n\nKey improvements:\n- 2x context understanding\n- Native multimodal reasoning\n- Real-time collaboration features\n\nTry it now at https://chat.openai.com",
+      "createdAt": "2026-03-04T17:00:00.000Z",
+      "likes": 89000,
+      "retweets": 23000,
+      "replies": 6700,
+      "quotes": 4500,
+      "impressions": 32000000,
+      "media": [],
+      "urls": ["https://chat.openai.com"],
+      "isRetweet": false,
+      "quotedTweetId": null,
+      "quotedTweet": null
+    },
+    {
+      "id": "1896555544433221099",
+      "text": "Our research on AI alignment shows promising results. New paper: 'Scalable Oversight for Large Language Models' is now available.",
+      "createdAt": "2026-03-03T20:00:00.000Z",
+      "likes": 34000,
+      "retweets": 8900,
+      "replies": 2300,
+      "quotes": 1200,
+      "impressions": 15000000,
+      "media": [],
+      "urls": ["https://arxiv.org/abs/example"],
+      "isRetweet": false,
+      "quotedTweetId": null,
+      "quotedTweet": null
+    },
+    {
+      "id": "1896555544433221098",
+      "text": "We're hiring! Looking for exceptional researchers and engineers to join us in building safe, beneficial AI.\n\nOpen roles across research, engineering, policy, and operations.",
+      "createdAt": "2026-03-02T16:30:00.000Z",
+      "likes": 12000,
+      "retweets": 5600,
+      "replies": 1800,
+      "quotes": 890,
+      "impressions": 8900000,
+      "media": [],
+      "urls": ["https://openai.com/careers"],
+      "isRetweet": false,
+      "quotedTweetId": null,
+      "quotedTweet": null
+    }
+  ],
+  "lastTweetId": "1896555544433221100",
+  "lastFetchedAt": "2026-03-05T00:00:00.000Z"
+}

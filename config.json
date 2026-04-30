@@ -1,0 +1,12 @@
+{
+  "users": [
+    "elonmusk",
+    "OpenAI",
+    "veraborner"
+  ],
+  "settings": {
+    "maxTweetsPerUser": 100,
+    "excludeReplies": true,
+    "excludeRetweets": false
+  }
+}
